@@ -42,7 +42,7 @@ def static():
     a = m.get("author", {})
     check("author.name netdigitaltech, no email", a.get("name") == "netdigitaltech" and "email" not in a, a)
     check("homepage on wapliss.com", str(m.get("homepage", "")).startswith("https://wapliss.com/"))
-    check("repository is the public GitHub repo", m.get("repository") == "https://github.com/proteuscrypto/wapliss-for-grok")
+    check("repository is the public GitHub repo", m.get("repository") == "https://github.com/wapliss/whatsapp-for-grok")
     check("license MIT + LICENSE file", m.get("license") == "MIT" and (ROOT / "LICENSE").is_file())
     kw = m.get("keywords", [])
     check("keywords are brand-scoped (all contain 'wapliss')", bool(kw) and all("wapliss" in k for k in kw), kw)
@@ -88,7 +88,7 @@ def static():
     check("no curl|bash or remote code execution", not re.search(r"curl[^\n]*\|\s*(ba)?sh|iex\s*\(", blob))
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     check("README: install command and creator",
-          "grok plugin install proteuscrypto/wapliss-for-grok --trust" in readme and "netdigitaltech" in readme)
+          "grok plugin install wapliss/whatsapp-for-grok --trust" in readme and "netdigitaltech" in readme)
     check("README declares the network endpoint", "https://wapliss.com/mcp/v1" in readme)
     check("CHANGELOG mentions the current version", m.get("version", "?") in (ROOT / "CHANGELOG.md").read_text(encoding="utf-8"))
 
