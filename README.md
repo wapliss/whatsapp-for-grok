@@ -30,7 +30,7 @@
 > **📘 Step-by-step guide:** [WhatsApp + Grok (English)](https://wapliss.com/en/grok?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-grok)  
 > **More:** [Pricing (free plan)](https://wapliss.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-grok) · [Security & privacy](https://wapliss.com/en/security?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-grok) · [All assistants](https://wapliss.com/en/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-grok)
 
-> **Main repository:** [proteuscrypto/wapliss](https://github.com/proteuscrypto/wapliss): every assistant, the full tool list, plans and FAQ. Also listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.proteuscrypto/wapliss) as `io.github.proteuscrypto/wapliss`.
+> **Main repository:** [wapliss/wapliss](https://github.com/wapliss/wapliss): every assistant, the full tool list, plans and FAQ. Also listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.wapliss/wapliss) as `io.github.wapliss/wapliss`.
 
 ---
 
@@ -50,7 +50,7 @@ server; it stores no account data, messages or credentials.
 
 | Surface | How | Status |
 | --- | --- | --- |
-| Grok Build (CLI) | `grok plugin install proteuscrypto/wapliss-for-grok --trust` | Supported (plugin format validated) |
+| Grok Build (CLI) | `grok plugin install wapliss/wapliss-for-grok --trust` | Supported (plugin format validated) |
 | Grok Build plugin marketplace | `/marketplace` → Wapliss, or `grok plugin install wapliss-whatsapp --trust` | Submitted to the xAI catalog |
 | grok.com, Grok iOS and Android | **grok.com/connectors → New Connector → Custom** → `https://wapliss.com/mcp/v1` | Custom MCP connector (Grok paid plans) |
 | xAI API (Responses API, xAI SDK) | Remote MCP tool with `server_url` `https://wapliss.com/mcp/v1` and a personal API key | For developers (key from the Wapliss dashboard); not tested yet |
@@ -62,7 +62,7 @@ server; it stores no account data, messages or credentials.
 2. Install the plugin in Grok Build:
 
    ```bash
-   grok plugin install proteuscrypto/wapliss-for-grok --trust
+   grok plugin install wapliss/wapliss-for-grok --trust
    ```
 
    Only the MCP server, without the skill:
@@ -283,14 +283,14 @@ the same 16 tools, voice-note transcripts and photo descriptions.
 
 | Assistant | Where it works | Format | Get it | Guide |
 | --- | --- | --- | --- | --- |
-| Claude | Claude.ai, Claude Desktop, Claude Code | Custom connector / Claude plugin | [github.com/proteuscrypto/wapliss-whatsapp-for-claude](https://github.com/proteuscrypto/wapliss-whatsapp-for-claude) | [Guide](https://wapliss.com/en/claude) |
-| ChatGPT | ChatGPT web and desktop | ChatGPT plugin (Agent Plugins) / custom MCP connector | [github.com/proteuscrypto/wapliss-for-chatgpt](https://github.com/proteuscrypto/wapliss-for-chatgpt) | [Guide](https://wapliss.com/en/chatgpt) |
-| Gemini | Gemini app, Gemini CLI, Antigravity | Connected app, Gemini CLI extension, Antigravity plugin | [github.com/proteuscrypto/wapliss-for-gemini](https://github.com/proteuscrypto/wapliss-for-gemini) | [Guide](https://wapliss.com/en/gemini) |
-| DeepSeek | DeepSeek Harness (dsh) | dsh bundle | [github.com/proteuscrypto/wapliss-for-deepseek](https://github.com/proteuscrypto/wapliss-for-deepseek) | [Guide](https://wapliss.com/en/deepseek) |
-| GitHub Copilot | VS Code, Copilot CLI, Copilot app | Agent Plugins 1.0 | [github.com/proteuscrypto/wapliss-for-copilot](https://github.com/proteuscrypto/wapliss-for-copilot) | [Guide](https://wapliss.com/en/copilot) |
+| Claude | Claude.ai, Claude Desktop, Claude Code | Custom connector / Claude plugin | [github.com/wapliss/wapliss-whatsapp-for-claude](https://github.com/wapliss/wapliss-whatsapp-for-claude) | [Guide](https://wapliss.com/en/claude) |
+| ChatGPT | ChatGPT web and desktop | ChatGPT plugin (Agent Plugins) / custom MCP connector | [github.com/wapliss/wapliss-for-chatgpt](https://github.com/wapliss/wapliss-for-chatgpt) | [Guide](https://wapliss.com/en/chatgpt) |
+| Gemini | Gemini app, Gemini CLI, Antigravity | Connected app, Gemini CLI extension, Antigravity plugin | [github.com/wapliss/wapliss-for-gemini](https://github.com/wapliss/wapliss-for-gemini) | [Guide](https://wapliss.com/en/gemini) |
+| DeepSeek | DeepSeek Harness (dsh) | dsh bundle | [github.com/wapliss/wapliss-for-deepseek](https://github.com/wapliss/wapliss-for-deepseek) | [Guide](https://wapliss.com/en/deepseek) |
+| GitHub Copilot | VS Code, Copilot CLI, Copilot app | Agent Plugins 1.0 | [github.com/wapliss/wapliss-for-copilot](https://github.com/wapliss/wapliss-for-copilot) | [Guide](https://wapliss.com/en/copilot) |
 | **Grok** | Grok Build, grok.com connectors, xAI API | Grok Build plugin / custom MCP connector | this repository | [Guide](https://wapliss.com/en/grok) |
-| Perplexity | Perplexity web, desktop and mobile, Perplexity Computer | Custom plugin / custom remote connector | [github.com/proteuscrypto/wapliss-for-perplexity](https://github.com/proteuscrypto/wapliss-for-perplexity) | [Guide](https://wapliss.com/en/perplexity) |
-| Microsoft 365 Copilot | Microsoft 365 Copilot (work accounts), Teams, Outlook | Declarative agent with a remote MCP action | [github.com/proteuscrypto/wapliss-for-m365-copilot](https://github.com/proteuscrypto/wapliss-for-m365-copilot) | [Guide](https://wapliss.com/en/whatsapp-mcp) |
+| Perplexity | Perplexity web, desktop and mobile, Perplexity Computer | Custom plugin / custom remote connector | [github.com/wapliss/wapliss-for-perplexity](https://github.com/wapliss/wapliss-for-perplexity) | [Guide](https://wapliss.com/en/perplexity) |
+| Microsoft 365 Copilot | Microsoft 365 Copilot (work accounts), Teams, Outlook | Declarative agent with a remote MCP action | [github.com/wapliss/wapliss-for-m365-copilot](https://github.com/wapliss/wapliss-for-m365-copilot) | [Guide](https://wapliss.com/en/whatsapp-mcp) |
 | Any MCP client | Clients with remote MCP (Streamable HTTP) | OAuth 2.1, or a personal API key | [wapliss.com/en/whatsapp-mcp](https://wapliss.com/en/whatsapp-mcp) | [Guide](https://wapliss.com/en/whatsapp-mcp) |
 
 ## Credits and support
@@ -299,7 +299,7 @@ the same 16 tools, voice-note transcripts and photo descriptions.
   ([GitHub](https://github.com/netdigitaltech)), the company that created and owns
   [Wapliss](https://wapliss.com/). NetDigitalTech builds web, mobile and AI
   applications. Albuquerque, New Mexico, USA · commerce@netdigitaltech.com
-- Support: [open an issue](https://github.com/proteuscrypto/wapliss-for-grok/issues) in this repository.
+- Support: [open an issue](https://github.com/wapliss/wapliss-for-grok/issues) in this repository.
 - Integration guide: [wapliss.com/en/grok](https://wapliss.com/en/grok)
 
 
