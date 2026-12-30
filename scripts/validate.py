@@ -21,7 +21,8 @@ MCP_KEYS = {"type", "url", "enabled", "headers", "oauth", "startup_timeout_sec",
 GENERIC = {"whatsapp", "mcp", "chat", "messages", "messaging", "sms", "api", "ai"}
 TOOLS = {"send_text_message", "send_image", "send_document", "send_audio", "send_video", "send_location",
          "send_contact", "send_poll", "forward_messages", "get_chats", "get_chat_history", "get_message",
-         "get_last_incoming_messages", "get_last_outgoing_messages", "get_group", "get_account_status"}
+         "get_last_incoming_messages", "get_last_outgoing_messages", "get_group", "get_account_status",
+         "reply_message", "send_reaction", "edit_message", "delete_message", "mark_read", "set_typing"}
 
 
 def check(name, cond, extra=""):
@@ -79,7 +80,7 @@ def static():
             check(f"{d.name}: name matches directory", bool(name_m) and name_m.group(1) == d.name)
             check(f"{d.name}: description present", "description:" in fm.group(1))
         missing = [t for t in TOOLS if f"`{t}`" not in text]
-        check(f"{d.name}: documents all 16 tools", not missing, missing)
+        check(f"{d.name}: documents all 22 tools", not missing, missing)
         check(f"{d.name}: tells Grok users how to authenticate", "/mcps" in text)
 
     blob = "".join(p.read_text(encoding="utf-8", errors="ignore") for p in ROOT.rglob("*")
